@@ -1,4 +1,4 @@
-# Simple Climate Card
+# Complex Climate Card
 A custom card for [Home Assistant](https://www.home-assistant.io/) to control multiple complex climate devices such as mini-split heat pumps.
 
 ## How to Install
